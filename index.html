@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ELC Developers | Keep Screen On for Android</title>
+<meta name="description" content="Keep Screen On helps your Android screen stay awake in the app you choose. Find setup instructions, privacy information and support from ELC Developers.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#eff4ff;background:#101520;font:1.05rem/1.65 system-ui,sans-serif}
+main,header,footer{width:min(90%,68rem);margin:auto}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:1.3rem;flex-wrap:wrap}
+header{padding:1.5rem 0 2rem}header strong{letter-spacing:-.04em;font-size:1.22rem}
+header strong:before{content:"";display:inline-block;background:#b8d4ff;width:.78em;height:.78em;border-radius:50%;margin-right:.56em;box-shadow:0 0 18px #83aeff88}
+a{color:#b8d4ff;text-underline-offset:.26em;overflow-wrap:anywhere}a:hover{color:white}a:focus-visible{outline:3px solid #ffd98b;outline-offset:5px}
+nav a{text-decoration:none;font-size:.98rem;padding:8px 0}
+.hero{display:grid;grid-template-columns:1.12fr 1fr;align-items:center;background:#182742;border-radius:2rem;overflow:hidden}
+.copy{padding:clamp(1.5rem,5vw,4rem) 0 clamp(1.5rem,5vw,4rem) clamp(1.5rem,5vw,4rem)}
+h1,h2{letter-spacing:-.045em;line-height:1.06;margin:0}
+h1{font-size:clamp(2.75rem,6vw,4.8rem);margin-top:.35em}h1 span{display:block;color:#b8d4ff}
+h2{font-size:clamp(1.8rem,4vw,2.35rem)}
+p{color:#c3cfe1;max-width:43ch}
+small{color:#a5dccc;letter-spacing:.12em;font-weight:700;font-size:.78rem}
+.cta{display:inline-block;background:#b8d4ff;color:#142845;padding:.72rem 1.4rem;border-radius:2rem;font-weight:650;text-decoration:none;margin-top:.65rem}
+.cta:hover{background:white;color:#142845}
+svg{display:block;width:100%}
+section{padding:3rem 2%;border-bottom:1px solid #303c4e}
+ol{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;padding:0;margin:2rem 0 0;list-style:none;counter-reset:steps}
+li{counter-increment:steps;color:#c3cfe1}li strong{display:block;color:white;margin:.6rem 0;font-size:1.14rem}
+li:before{content:"0" counter(steps);color:#a5dccc;font-weight:bold;letter-spacing:.1rem}
+footer{padding:1.75rem 0 2.5rem;color:#b1bfd5}
+@media(max-width:740px){.hero,ol{grid-template-columns:1fr}.copy{padding:1.8rem 1.5rem 0}svg{max-width:20rem;margin:auto}ol{gap:1.2rem}header{gap:.25rem;padding:1rem 0}section{padding:2rem 0}}
+</style>
+</head>
+<body>
+<header><strong>ELC Developers</strong><nav><a href="#support">Support</a><a href="keep-screen-on/privacy/">Privacy policy</a></nav></header>
+<main>
+<div class="hero">
+<div class="copy">
+<small>ANDROID 12 AND LATER</small>
+<h1>Keep <span>Screen On</span></h1>
+<p>Read a recipe without tapping the screen with messy hands. Pick one app to keep the display awake. Switch away and your usual timeout takes over.</p>
+<a class="cta" href="#setup">How to set it up ↓</a>
+</div>
+<svg viewBox="0 0 440 440" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs><radialGradient id="light"><stop stop-color="#4276bf"/><stop offset="1" stop-color="#182742"/></radialGradient></defs>
+<circle cx="220" cy="220" r="220" fill="url(#light)"/>
+<g fill="none" stroke="#a8c7fa" opacity=".32"><circle cx="220" cy="220" r="132"/><circle cx="220" cy="220" r="166"/><circle cx="220" cy="220" r="200"/></g>
+<g fill="#dceaff"><circle cx="54" cy="220" r="5"/><circle cx="352" cy="220" r="4"/><circle cx="340" cy="60" r="5"/></g>
+<g transform="translate(220 220) rotate(9) scale(4.15) translate(-54 -54)">
+<rect x="34" y="23" width="40" height="62" rx="7" fill="#142845"/>
+<g stroke="#A8C7FA" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path stroke-width="4" d="M41,23 H67 Q74,23 74,30 V78 Q74,85 67,85 H41 Q34,85 34,78 V30 Q34,23 41,23 Z"/>
+<path fill="#A8C7FA" stroke="none" d="M54,43 A8,8 0,1 0,54 59 A8,8 0,1 0,54 43 Z"/>
+<path stroke-width="2.5" d="M54,35 V39 M54,63 V67 M38,51 H42 M66,51 H70 M43,40 L46,43 M62,59 L65,62 M43,62 L46,59 M62,43 L65,40 M49,76 H59"/>
+</g>
+</g></svg></div>
+<section id="setup"><h2>Set up automatic protection</h2>
+<ol>
+<li><strong>Choose an app</strong>Open Manage applications, search for the app you want and tap Save selection. You can replace it at any time.</li>
+<li><strong>Allow special access</strong>Usage access identifies the open app. Display over other apps lets a tiny transparent overlay keep the screen awake without receiving touches.</li>
+<li><strong>Start when you need it</strong>Turn on Automatic protection, review the disclosure and tap Agree and start. Stop from the dashboard or notification.</li>
+</ol></section>
+<section id="support">
+<h2>Need help?</h2>
+<p>“Waiting” means monitoring is on. Open your selected app to keep the display awake. You can still lock your phone manually.</p>
+<p>For support, include your Android version and what happened. Leave out passwords, personal screenshots and payment details.</p>
+<a href="mailto:elcdevstudio@gmail.com">elcdevstudio@gmail.com</a>
+</section>
+</main>
+<footer>ELC Developers<a href="keep-screen-on/privacy/">Keep Screen On privacy policy</a></footer>
+</body></html>
